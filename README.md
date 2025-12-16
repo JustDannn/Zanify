@@ -2,7 +2,7 @@
   <img src="public/favicon.svg" width="80" alt="Zanify Logo">
 </p>
 
-<h1 align="center">🎵 Zanify</h1>
+<h1 align="center">Zanify</h1>
 
 <p align="center">
   <strong>A modern music streaming platform built with the TALL Stack</strong>
@@ -19,7 +19,7 @@
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
 - [Overview](#-overview)
 - [Features](#-features)
@@ -37,7 +37,7 @@
 
 ---
 
-## 🎯 Overview
+## Overview
 
 **Zanify** is a full-featured music streaming web application inspired by Spotify, built using the **TALL Stack** (Tailwind CSS, Alpine.js, Livewire, and Laravel). It provides a seamless, SPA-like experience for users to discover, play, and manage their music library.
 
@@ -45,30 +45,30 @@ The application features real-time music playback, playlist management, user lib
 
 ---
 
-## ✨ Features
+## Features
 
-### For Users 👥
-- **🎧 Music Playback** - Full-featured audio player with play/pause, next/previous, volume control, and progress seeking
-- **🔀 Shuffle Mode** - Smart shuffle using fuzzy matching to find similar songs by artist
-- **🔁 Repeat Modes** - Three modes: off, repeat all (circular queue), and repeat one
-- **❤️ Liked Songs** - Save and organize your favorite tracks
-- **📚 Playlists** - Create, edit, and manage custom playlists
-- **🕐 Recently Played** - Track your listening history (last 7 days)
-- **🔍 Search** - Search songs, albums, and artists with instant results
-- **📱 Responsive Design** - Beautiful dark theme UI that works on all devices
-- **🎨 Daily Mixes** - Personalized playlists based on your listening habits
-- **🎵 Queue Management** - Add songs to queue, reorder, and manage playback
+### For Users
+- ** Music Playback** - Full-featured audio player with play/pause, next/previous, volume control, and progress seeking
+- ** Shuffle Mode** - Smart shuffle using fuzzy matching to find similar songs by artist
+- ** Repeat Modes** - Three modes: off, repeat all (circular queue), and repeat one
+- ** Liked Songs** - Save and organize your favorite tracks
+- ** Playlists** - Create, edit, and manage custom playlists
+- ** Recently Played** - Track your listening history (last 7 days)
+- ** Search** - Search songs, albums, and artists with instant results
+- ** Responsive Design** - Beautiful dark theme UI that works on all devices
+- ** Daily Mixes** - Personalized playlists based on your listening habits
+- ** Queue Management** - Add songs to queue, reorder, and manage playback
 
-### For Admins 👨‍💼
-- **📤 Song Upload** - Upload MP3/WAV files with automatic metadata extraction
-- **🎤 Artist Management** - Create, edit, and delete artists with photos and bios
-- **💿 Album Management** - Manage albums with cover art and song assignments
-- **📊 Analytics View** - Track streams, listeners, and saves for each song
-- **✏️ Content Editing** - Edit song details, covers, and artist associations
+### For Admins 
+- ** Song Upload** - Upload MP3/WAV files with automatic metadata extraction
+- ** Artist Management** - Create, edit, and delete artists with photos and bios
+- ** Album Management** - Manage albums with cover art and song assignments
+- ** Analytics View** - Track streams, listeners, and saves for each song
+- ** Content Editing** - Edit song details, covers, and artist associations
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### TALL Stack
 | Technology | Version | Purpose |
@@ -100,7 +100,7 @@ The application features real-time music playback, playlist management, user lib
 
 ---
 
-## 🏗 Architecture
+## Architecture
 
 ### Application Flow
 
@@ -203,7 +203,7 @@ The application uses Livewire's event system for component communication:
 
 ---
 
-## 📊 Database Schema
+## Database Schema
 
 ### Entity Relationship Diagram
 
@@ -279,7 +279,7 @@ The application uses Livewire's event system for component communication:
 
 ---
 
-## 🚀 Installation
+## Installation
 
 ### Prerequisites
 
@@ -378,7 +378,7 @@ This will run:
 
 ---
 
-## ⚙️ Configuration
+## Configuration
 
 ### Environment Variables
 
@@ -407,7 +407,7 @@ Login at `/login` with these credentials to access the admin dashboard at `/admi
 
 ---
 
-## 📖 Usage Guide
+## Usage Guide
 
 ### For Users
 
@@ -420,16 +420,16 @@ Login at `/login` with these credentials to access the admin dashboard at `/admi
 #### Playing Music
 1. Click on any song, album, or artist
 2. Use the player controls at the bottom:
-   - ▶️ Play/Pause
-   - ⏮️ Previous (restart if > 3 seconds played, else go back)
-   - ⏭️ Next
-   - 🔀 Shuffle (finds similar songs)
-   - 🔁 Repeat (off → all → one)
+   -  Play/Pause
+   -  Previous (restart if > 3 seconds played, else go back)
+   -  Next
+   -  Shuffle (finds similar songs)
+   -  Repeat (off → all → one)
 3. Adjust volume with the slider
 4. Click the queue icon to manage upcoming songs
 
 #### Managing Library
-- **Liked Songs**: Click the heart ❤️ on any song to save it
+- **Liked Songs**: Click the heart on any song to save it
 - **Create Playlist**: Click "+ Create Playlist" in the sidebar
 - **Add to Playlist**: Right-click or use the menu on any song
 - **View History**: Go to Recently Played to see your last 7 days
@@ -510,7 +510,7 @@ History ◄──► Current Song ◄──► Queue/Source Songs
 
 ---
 
-## 👨‍💼 Admin Dashboard
+## Admin Dashboard
 
 ### Dashboard Layout
 
@@ -528,8 +528,8 @@ History ◄──► Current Song ◄──► Queue/Source Songs
 │  │ Stats   │  │  ┌───┬──────────┬────────┬─────────┬────────┐ │ │
 │  │         │  │  │   │  Name    │Streams │Listeners│ Actions│ │ │
 │  │         │  │  ├───┼──────────┼────────┼─────────┼────────┤ │ │
-│  │         │  │  │ 🎵│ Song 1   │ 1,234  │   567   │ ✏️ 🗑️ │ │ │
-│  │         │  │  │ 🎵│ Song 2   │   890  │   234   │ ✏️ 🗑️ │ │ │
+│  │         │  │  │   │ Song 1   │ 1,234  │   567   │        │ │ │
+│  │         │  │  │   │ Song 2   │   890  │   234   │        │ │ │
 │  │         │  │  └───┴──────────┴────────┴─────────┴────────┘ │ │
 │  │         │  │                                                │ │
 │  └─────────┘  └───────────────────────────────────────────────┘ │
@@ -560,7 +560,7 @@ History ◄──► Current Song ◄──► Queue/Source Songs
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 zanify/
@@ -651,7 +651,7 @@ zanify/
 
 ---
 
-## 🧪 Testing
+##  Testing
 
 ```bash
 # Run all tests
@@ -666,7 +666,7 @@ php artisan test --filter=ExampleTest
 
 ---
 
-## 🤝 Contributing
+##  Contributing
 
 1. Fork the repository
 2. Create a feature branch (`git checkout -b feature/amazing-feature`)
@@ -674,21 +674,7 @@ php artisan test --filter=ExampleTest
 4. Push to the branch (`git push origin feature/amazing-feature`)
 5. Open a Pull Request
 
-### Development Guidelines
-- Follow PSR-12 coding standards
-- Use Laravel Pint for code formatting: `./vendor/bin/pint`
-- Write tests for new features
-- Update documentation as needed
-
----
-
-## 📄 License
-
-This project is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-
----
-
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [Laravel](https://laravel.com) - The PHP framework
 - [Livewire](https://livewire.laravel.com) - Full-stack framework
@@ -698,5 +684,5 @@ This project is open-sourced software licensed under the [MIT license](https://o
 ---
 
 <p align="center">
-  Made with ❤️ by <a href="https://github.com/JustDannn">JustDann</a>
+  Made with ❤️ by <a href="https://github.com/JustDannn">Zanify's Team</a>
 </p>
