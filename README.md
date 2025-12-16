@@ -48,23 +48,23 @@ The application features real-time music playback, playlist management, user lib
 ## Features
 
 ### For Users
-- ** Music Playback** - Full-featured audio player with play/pause, next/previous, volume control, and progress seeking
-- ** Shuffle Mode** - Smart shuffle using fuzzy matching to find similar songs by artist
-- ** Repeat Modes** - Three modes: off, repeat all (circular queue), and repeat one
-- ** Liked Songs** - Save and organize your favorite tracks
-- ** Playlists** - Create, edit, and manage custom playlists
-- ** Recently Played** - Track your listening history (last 7 days)
-- ** Search** - Search songs, albums, and artists with instant results
-- ** Responsive Design** - Beautiful dark theme UI that works on all devices
-- ** Daily Mixes** - Personalized playlists based on your listening habits
-- ** Queue Management** - Add songs to queue, reorder, and manage playback
+- **Music Playback** - Full-featured audio player with play/pause, next/previous, volume control, and progress seeking
+- **Shuffle Mode** - Smart shuffle using fuzzy matching to find similar songs by artist
+- **Repeat Modes** - Three modes: off, repeat all (circular queue), and repeat one
+- **Liked Songs** - Save and organize your favorite tracks
+- **Playlists** - Create, edit, and manage custom playlists
+- **Recently Played** - Track your listening history (last 7 days)
+- **Search** - Search songs, albums, and artists with instant results
+- **Responsive Design** - Beautiful dark theme UI that works on all devices
+- **Daily Mixes** - Personalized playlists based on your listening habits
+- **Queue Management** - Add songs to queue, reorder, and manage playback
 
 ### For Admins 
-- ** Song Upload** - Upload MP3/WAV files with automatic metadata extraction
-- ** Artist Management** - Create, edit, and delete artists with photos and bios
-- ** Album Management** - Manage albums with cover art and song assignments
-- ** Analytics View** - Track streams, listeners, and saves for each song
-- ** Content Editing** - Edit song details, covers, and artist associations
+- **Song Upload** - Upload MP3/WAV files with automatic metadata extraction
+- **Artist Management** - Create, edit, and delete artists with photos and bios
+- **Album Management** - Manage albums with cover art and song assignments
+- **Analytics View** - Track streams, listeners, and saves for each song
+- **Content Editing** - Edit song details, covers, and artist associations
 
 ---
 
